@@ -1,0 +1,9 @@
+citra,kelas,masukan,detektor,jumlah titik,waktu (ms),% nampan,% daun sehat,% sekitar bercak
+teh_041,berat,mentah,ORB,490,16.5,0.03,0.04,0.93
+teh_041,berat,mentah,SIFT,336,147.4,0.29,0.36,0.35
+teh_041,berat,praproses,ORB,476,7.7,0.03,0.04,0.94
+teh_041,berat,praproses,SIFT,195,115.9,0.22,0.25,0.53
+teh_001,sehat,mentah,ORB,149,7.2,0.39,0.61,0.0
+teh_001,sehat,mentah,SIFT,222,140.2,0.4,0.6,0.0
+teh_001,sehat,praproses,ORB,29,5.7,0.07,0.93,0.0
+teh_001,sehat,praproses,SIFT,118,103.0,0.42,0.58,0.0
