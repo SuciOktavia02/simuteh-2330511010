@@ -15,7 +15,7 @@ import csv
 import cv2
 import numpy as np
 
-SEED = 1010         # GANTI dengan 4 digit terakhir NIM Anda
+SEED = 1010          # 4 digit terakhir NIM 2330511010
 N_PER_KELAS = 20     # 20 citra x 3 kelas = 60 citra
 H, W = 480, 640
 KELAS = ["sehat", "ringan", "berat"]
